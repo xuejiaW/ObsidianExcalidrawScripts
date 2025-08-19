@@ -1,0 +1,14 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- 实线 (solid) -->
+  <line x1="2" y1="6" x2="10" y2="6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  
+  <!-- 虚线 (dashed) -->
+  <line x1="2" y1="12" x2="10" y2="12" stroke="currentColor" stroke-width="2" stroke-dasharray="3 2" stroke-linecap="round"/>
+  
+  <!-- 点线 (dotted) -->
+  <line x1="2" y1="18" x2="10" y2="18" stroke="currentColor" stroke-width="2" stroke-dasharray="1 2" stroke-linecap="round"/>
+  
+  <!-- 循环箭头指示切换功能 -->
+  <path d="M16 8 C18 6, 22 6, 22 10 C22 14, 18 14, 16 12" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <path d="M19 9 L22 10 L19 11" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+</svg>
